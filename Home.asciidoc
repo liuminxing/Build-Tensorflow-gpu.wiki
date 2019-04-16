@@ -1,0 +1,2 @@
+Welcome to the Build-Tensorflow-gpu wiki!
+As we all known, the computation with gpu is 50 times faster than with cpu. So how to biuld a tensorflow gpu on your Computer.
